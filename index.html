@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escuela Primaria Luz y Ciencia</title>
+    <meta name="description" content="Sitio oficial de la Escuela Primaria Luz y Ciencia, La Pe, Ejutla de Crespo">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #2e7d32;
+            color: #fff;
+            padding: 25px;
+            text-align: center;
+        }
+        nav {
+            background-color: #1b5e20;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav ul li a {
+            display: block;
+            padding: 14px 20px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            background-color: #0d3b12;
+        }
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+        section {
+            background: #fff;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2e7d32;
+        }
+        .cards, .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .card, .foto {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .foto img {
+            max-width: 100%;
+            border-radius: 6px;
+        }
+        form label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            margin-top: 15px;
+            background-color: #2e7d32;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: #1b5e20;
+        }
+        footer {
+            background-color: #2e7d32;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Escuela Primaria "Luz y Ciencia"</h1>
+    <p>Comunidad de La Pe, Ejutla de Crespo</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#oferta">Oferta Educativa</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#descargas">Descargas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>La Escuela Primaria Luz y Ciencia brinda educación básica con enfoque humanista, científico y comunitario.</p>
+</section>
+
+<section id="nosotros">
+    <h2>¿Quiénes somos?</h2>
+    <p>Institución comprometida con la formación académica, ética y social de la niñez de La Pe, Ejutla de Crespo.</p>
+</section>
+
+<section id="oferta">
+    <h2>Oferta educativa</h2>
+    <div class="cards">
+        <div class="card"><h3>Primer ciclo</h3><p>1° y 2° grado</p></div>
+        <div class="card"><h3>Segundo ciclo</h3><p>3° y 4° grado</p></div>
+        <div class="card"><h3>Tercer ciclo</h3><p>5° y 6° grado</p></div>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>Galería de fotos</h2>
+    <div class="galeria">
+        <div class="foto"><img src="foto1.jpg" alt="Actividad escolar"></div>
+        <div class="foto"><img src="foto2.jpg" alt="Evento cívico"></div>
+        <div class="foto"><img src="foto3.jpg" alt="Trabajo en aula"></div>
+    </div>
+</section>
+
+<section id="descargas">
+    <h2>Descargas</h2>
+    <ul>
+        <li><a href="calendario_escolar.pdf" download>Calendario escolar</a></li>
+        <li><a href="reglamento_escolar.pdf" download>Reglamento escolar</a></li>
+        <li><a href="avisos.pdf" download>Avisos generales</a></li>
+    </ul>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <form>
+        <label>Nombre</label>
+        <input type="text" required>
+        <label>Correo electrónico</label>
+        <input type="email" required>
+        <label>Mensaje</label>
+        <textarea rows="4" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 Escuela Primaria Luz y Ciencia</p>
+</footer>
+
+</body>
+</html>
